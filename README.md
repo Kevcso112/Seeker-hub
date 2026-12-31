@@ -1,2 +1,2 @@
-# Seeker-hub
-Its a roblox script called Seeker hub
+# Kevcso's scripts
+thats my scripts
