@@ -41,6 +41,7 @@ local close = new("TextButton", main, 266, 0, 34, 34, BLUE, "X")
 
 local seeker = new("TextButton", main, 20, 52, 260, 46, BLUE, "seekerhub")
 local finder = new("TextButton", main, 20, 108, 260, 46, BLUE, "magyar serv finder")
+local seekerv2 = new("TextButton", main, 20, 164, 260, 46, BLUE, "seekerv2")
 
 local small = new("TextButton", gui, 10, 120, 44, 44, BLUE, "K")
 small.Visible = false
@@ -79,6 +80,7 @@ local function load(button, file, name)
 end
 load(seeker, "Seeker_Hub.lua", "seekerhub")
 load(finder, "Magyar.lua", "magyar serv finder")
+load(seekerv2, "SeekerHubV2.lua", "seekerv2")
 
 -- a fejlécnél fogva mozgatható
 local dragStart, startPos
